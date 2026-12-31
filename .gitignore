@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+.vite/
+
+# Local & environment files
+*.local
+.env
+.env.*
+
+# Test coverage
+coverage/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
